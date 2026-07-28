@@ -6,5 +6,5 @@ import react from "@vitejs/plugin-react";
 // If you deploy to Netlify/Vercel instead, leave base as "/".
 export default defineConfig({
   plugins: [react()],
-  base: "/qcto-lmis/",
+  base: "/app1/",
 });
